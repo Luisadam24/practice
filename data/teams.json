@@ -1,0 +1,142 @@
+[
+    {"name":"Manchester United",
+     "country":"England",
+     "founded":1878,
+     "logo":"images/man-u-logo.webp",
+     "history":"Won 3 champions league titles. Won 20 league titles. The record high, known as the red devils."
+     
+
+},
+    {"name":"Arsenal",
+    "country":"England",
+    "founded":1886,
+    "logo":"images/arsenal-logo.webp",
+    "history":"Founded in Woolwich, London by munitions workers as Dial Square"
+},
+    {"name":"Manchester City",
+    "country":"England",
+    "founded":1894,
+    "logo":"images/city-logo.webp",
+    "history":"Long in United's shadow, transformed after 2008 Abu Dhabi takeover. Pep Guardiola era made them dominant in England and won first Champions League in 2023"
+
+},
+{
+    "name": "Argentina",
+    "country": "Argentina",
+    "founded": 1893,
+    "logo": "images/argentina-logo.webp",
+    "history": "Three-time FIFA World Cup champions. Home to legendary players such as Diego Maradona and Lionel Messi."
+},
+{
+    "name": "Atletico Madrid",
+    "country": "Spain",
+    "founded": 1903,
+    "logo": "images/atletico-logo.webp",
+    "history": "One of Spain's biggest football clubs. Known for passionate supporters and the successful Diego Simeone era."
+},
+{
+    "name": "Chelsea",
+    "country": "England",
+    "founded": 1905,
+    "logo": "images/chelsea-logo.webp",
+    "history": "London-based club that won its first Champions League in 2012 and its second in 2021."
+},
+{
+    "name": "Hull City",
+    "country": "England",
+    "founded": 1904,
+    "logo": "images/hull-city-logo.webp",
+    "history": "Known as the Tigers because of their orange and black colours. Reached the FA Cup final in 2014."
+},
+{
+    "name": "Inter Milan",
+    "country": "Italy",
+    "founded": 1908,
+    "logo": "images/inter-logo.webp",
+    "history": "Famous for their blue and black colours. Became the first Italian club to win the continental treble in 2010."
+},
+{
+    "name": "Juventus",
+    "country": "Italy",
+    "founded": 1897,
+    "logo": "images/juventus-logo.webp",
+    "history": "One of Italy's most successful clubs. Known as the Old Lady and famous for their black and white stripes."
+},
+{
+    "name": "Liverpool",
+    "country": "England",
+    "founded": 1892,
+    "logo": "images/liverpool-logo.webp",
+    "history": "One of England's most successful clubs. Famous for their European achievements and the anthem You'll Never Walk Alone."
+},
+{
+    "name": "Real Madrid",
+    "country": "Spain",
+    "founded": 1902,
+    "logo": "images/real-madrid-logo.webp",
+    "history": "One of the world's most successful football clubs. Famous for winning numerous European titles and producing legendary players."
+},
+{
+    "name": "Barcelona",
+    "country": "Spain",
+    "founded": 1899,
+    "logo": "images/barcelona-logo.webp",
+    "history": "Famous for their La Masia academy, attacking football and legendary players such as Lionel Messi."
+},
+{
+    "name": "Senegal",
+    "country": "Senegal",
+    "founded": 1960,
+    "logo": "images/senegal-logo.webp",
+    "history": "African football powerhouse that won its first Africa Cup of Nations in 2021. Famous for producing Sadio Mane."
+},
+{
+    "name": "Morocco",
+    "country": "Morocco",
+    "founded": 1955,
+    "logo": "images/morocco-logo.webp",
+    "history": "Made history in 2022 by becoming the first African nation to reach the FIFA World Cup semifinals."
+},
+{
+    "name": "AC Milan",
+    "country": "Italy",
+    "founded": 1899,
+    "logo": "images/ac-milan-logo.webp",
+    "history": "One of Europe's most successful clubs, with seven European Cup and Champions League titles. Famous for Paolo Maldini and Kaka."
+},
+{
+    "name": "Newcastle United",
+    "country": "England",
+    "founded": 1892,
+    "logo": "images/newcastle-logo.webp",
+    "history": "Known as the Magpies. A historic English club famous for its passionate supporters and St James' Park."
+},
+{
+    "name": "AS Roma",
+    "country": "Italy",
+    "founded": 1927,
+    "logo": "images/roma-logo.webp",
+    "history": "Founded through the merger of Roman football clubs. Won the inaugural UEFA Europa Conference League in 2022."
+},
+{
+    "name": "PSG",
+    "country": "France",
+    "founded": 1970,
+    "logo": "images/psg-logo.webp",
+    "history": "Parisian football giant that won its first UEFA Champions League in 2025."
+},
+{
+    "name": "Como 1907",
+    "country": "Italy",
+    "founded": 1907,
+    "logo": "images/como-logo.webp",
+    "history": "Historic Italian club that returned to Serie A in 2024 after a 21-year absence."
+},
+{
+    "name": "Lille OSC",
+    "country": "France",
+    "founded": 1944,
+    "logo": "images/lille-logo.webp",
+    "history": "French football club that won the Ligue 1 championship in 2021, finishing ahead of Paris Saint-Germain."
+}
+]

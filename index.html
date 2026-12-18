@@ -3,10 +3,76 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Practice Website</title>
+    <meta name="description" content="Worlds top teams learn more about them, even their history">
+    <meta name="author" content="Luis Adam">
+    <meta property="og:title" content="Football Teams History">
+    <meta property="og:description" content="Worlds top teams know where they came from">
+    <meta property="og:image" content="https://github.com/Luisadam24/practice/images/machester.webp">
+    <meta property="og:url" content="https://github.com/Luisadam24/practice/index.html">
+    <meta property="og:type" content="website">
+     <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap"
+        rel="stylesheet">
+    <title>Football Teams History</title>
+    <!--Links-->
+    <link rel="icon" href="images/favicon.ico" type="x-icon">
+    <link rel="stylesheet" href="styles/normalize.css">
+    <link rel="stylesheet" href="styles/base.css">
+    <link rel="stylesheet" href="styles/large.css">
+    <!--Scripts-->
+    <script src="scripts/index.js" defer></script>
+
+    
+
 </head>
 <body>
-    <h1>Hello World!</h1>
-    <p>My first GitHub practice project.</p>
+    <header class="history-header">
+        <a href="index.html" class="brand">
+            <img src="images/brilliance.svg" alt="">
+            <span>Football History</span>
+        </a>
+        <button class="hamburger" id="menu-button">&#9776;</button>
+        <button class="theme-button" id="theme-button">🌙</button>
+        
+    </header>
+    <nav class="navigation" id="navigation">
+        
+        <a href="index.html">Home</a>
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact Us</a>
+        
+
+    </nav>
+    <main>
+        <h1>Football Teams History</h1>
+        <section class="teams-history">
+            <h2>Explore Football Heritage</h2>
+            <div class="view-buttons">
+                <button id="grid-button" class="selected" aria-pressed="true">Grid</button>
+                <button id="list-button" aria-pressed="false">List</button>
+            </div>
+            <div id="history-container" class="history-grid">
+                <p>Loading history cards....</p>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <div class="social-links">
+        <a href="https://www.instagram.com/adamusky24" target="_blank" rel="noopener noreferrer">
+            <img src="images/instagram.svg" alt="IG logo" width="24" height="24">
+        </a>
+        <a href="https://www.facebook.com" target="_blank" rel="noopener noreferrer">
+            <img src="images/facebook.svg" alt="Facebook logo" width="24" height="24">
+        </a>
+        <a href="https://wa.me/0787272320" target="_blank" rel="noopener noreferrer">
+            <img src="images/whatsapp.svg" alt="WhatsApp logo" width="24" height="24">
+        </a>
+        </div>
+        <p>&copy; <span id="current-year"></span> Luis Adam </p>
+        <p>Last Modified: <span id="last-modified"></span></p>
+    </footer>
+    
 </body>
 </html>
